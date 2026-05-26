@@ -1,0 +1,11 @@
+# test_conf.was
+# sirene_id, delay_in_ms
+A01, 0
+#A02, 5
+A03, 1
+#A04, 3
+A13, 13
+
+#Thundermod
+A05, 5
+A06, 10

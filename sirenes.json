@@ -1,0 +1,35 @@
+[
+    {
+        "name": "A02 / A05",
+        "type": "FS Mod 4016",
+        "ip": "127.0.0.1",
+        "lat": "53.01812454570692",
+        "lon": "6.558852478504178",
+        "channels": 2,
+        "testsound": "C:/AlertOne - Dutch interface/sound/A05/Westminster Chimes/3min.wav",
+        "volume": 1.0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0
+    },
+    {
+        "type": "FS Mod 5020B",
+        "name": "A01",
+        "ip": "127.0.0.1",
+        "lat": 53.018069686128705,
+        "lon": 6.558895393848417,
+        "radius": 30.0,
+        "testsound": "C:/AlertOne - Dutch interface/sound/A01/Westminster Chimes/3min.wav"
+    },
+    {
+        "name": "A13",
+        "type": "FS Model 7",
+        "ip": "192.168.0.10",
+        "lat": "",
+        "lon": "",
+        "radius": "70",
+        "testsound": "",
+        "mode": "",
+        "rotation_speed": "1",
+        "direction": "right"
+    }
+]

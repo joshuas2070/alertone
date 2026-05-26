@@ -1,0 +1,25 @@
+{
+    "controller_ip": "172.16.1.9",
+    "relays": [
+        {
+            "id": 1,
+            "alias": "Relay 1",
+            "pin": 5
+        },
+        {
+            "id": 2,
+            "alias": "Relay 2",
+            "pin": 6
+        },
+        {
+            "id": 3,
+            "alias": "Relay 3",
+            "pin": 7
+        },
+        {
+            "id": 4,
+            "alias": "Relay 4",
+            "pin": 8
+        }
+    ]
+}

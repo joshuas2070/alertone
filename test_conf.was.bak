@@ -1,0 +1,24 @@
+# test_conf.was
+[sirene_1]
+naam = SiraMod™ 5020I
+map = sound/A01
+type = spraak
+delay = 0
+
+[sirene_2]
+naam = Siramod™ 4016C
+map = sound/A02
+type = toon
+delay = 5
+
+[sirene_3]
+naam = SiraBeam 4I
+map = sound/A03
+type = toon
+delay = 12
+
+[sirene_3]
+naam = Howlium™ 4C
+map = sound/A04
+type = toon
+delay = 12
